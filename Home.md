@@ -19,4 +19,3 @@ Before the seminar, here is what we ask you to do:
 
 
 
-![https://www.pambazuka.org/node/96487](https://www.pambazuka.org/sites/default/files/styles/flexslider_full/public/field/image/PH-air-pollution-1024x576.jpg?itok=k2Frnjpv) Credits: Getty Image
