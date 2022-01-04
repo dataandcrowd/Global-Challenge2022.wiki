@@ -11,4 +11,8 @@ Before the seminar, here is what we ask you to do:
 3. Visit the page of Glasgow and Nigeria and read through the spatial and temporal variations of pollution (i.e. NO<sub>2</sub>, PM<sub>10</sub>, PM<sub>2.5</sub>) 
 
 ## Prerequisites: Group Activity  
-Having taken a look at the air quality information, you can break out into groups and begin a discussion. You can discuss topics such as 1) the spatial and temporal variation of urban air quality, 2) comparison of air quality between the two cities with regard to their weather conditions and built environment, and 3) the potential harm attributed to unequal exposure to air pollution.
+Having taken a look at the air quality information, you can break out into groups and begin a discussion. You can discuss topics such as:
+
+* The spatial and temporal variation of urban air quality
+* Comparison of air quality between the two cities with regard to their weather conditions and built environment
+* The potential harm attributed to unequal exposure to air pollution.
