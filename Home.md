@@ -8,7 +8,7 @@ Before the seminar, here is what we ask you to do:
 
 1. We kindly ask you to visit the air quality websites of Glasgow and Port Harcourt (Nigeria) and identify where the monitoring stations are. You can find the links and more info on Glasgow and Port Harcourt by simply clicking on the sidebars.
 2. Open Google Map or Google Earth and compare what the surrounding built environment looks like. What does it look like? Do you see any features?
-3. Visit the page of Glasgow and Nigeria and read through the spatial and temporal variations of pollution (i.e. NO<sub>2</sub>, PM<sub>10</sub>, PM<sub>2.5</sub>) 
+3. Visit the page of Glasgow and Port Harcourt and read through the spatial and temporal variations of pollution (i.e. NO<sub>2</sub>, PM<sub>10</sub>, PM<sub>2.5</sub>) 
 
 ## In Class: Group Activity
 In class, we will create breakout groups. We want you to focus on:
